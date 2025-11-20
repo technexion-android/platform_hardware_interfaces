@@ -166,6 +166,7 @@ vintf_compatibility_matrix {
     srcs: ["compatibility_matrix.202504.xml"],
     kernel_configs: [
         "kernel_config_b_6.12",
+        "kernel_config_b_6.18",
     ],
 }
 
