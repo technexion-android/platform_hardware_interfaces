@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-11-19T01:49:10Z",
+    "created": "2026-05-28T02:48:13Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.26"
   },
-  "name": "aosp_platform_hardware_interfaces-android-16.0.0_1.2.0",
+  "name": "aosp_platform_hardware_interfaces-android-16.0.0_2.0.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/1b44b2f6-ba3a-4119-88a0-30bae84c6ceb",
+  "documentNamespace": "https://nxp.com/spdx/8e02cdeb-2b71-464a-b46b-08f40b0997d8",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-1b44b2f6-ba3a-4119-88a0-30bae84c6ceb",
+      "SPDXID": "SPDXRef-package-8e02cdeb-2b71-464a-b46b-08f40b0997d8",
       "name": "aosp_platform_hardware_interfaces",
-      "versionInfo": "android-16.0.0_1.2.0",
+      "versionInfo": "android-16.0.0_2.0.0",
       "licenseConcluded": "(Apache-2.0)",
       "licenseDeclared": "(Apache-2.0)",
       "downloadLocation": "https://github.com/nxp-imx-android/aosp_platform_hardware_interfaces",
@@ -25,9 +25,9 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-37198f06-7dbf-42b9-b986-b48a2a76a6eb",
+      "SPDXID": "SPDXRef-package-8e02cdeb-2b71-464a-b46b-08f40b0997d8---eb443897-e982-459e-b10f-309394aa84e9",
       "name": "platform-hardware-interfaces",
-      "versionInfo": "android-16.0.0_r1",
+      "versionInfo": "android-16.0.0_r4",
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
       "homepage": "https://android.googlesource.com/platform/hardware/interfaces",
@@ -37,7 +37,7 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "6914ee23-9536-4ff0-aefe-51e20c590214",
+          "referenceLocator": "f3a22405-2d6e-43a9-a807-df6fc90c90f6",
           "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
@@ -48,12 +48,12 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-1b44b2f6-ba3a-4119-88a0-30bae84c6ceb"
+      "relatedSpdxElement": "SPDXRef-package-8e02cdeb-2b71-464a-b46b-08f40b0997d8"
     },
     {
-      "spdxElementId": "SPDXRef-package-1b44b2f6-ba3a-4119-88a0-30bae84c6ceb",
+      "spdxElementId": "SPDXRef-package-8e02cdeb-2b71-464a-b46b-08f40b0997d8",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-37198f06-7dbf-42b9-b986-b48a2a76a6eb"
+      "relatedSpdxElement": "SPDXRef-package-8e02cdeb-2b71-464a-b46b-08f40b0997d8---eb443897-e982-459e-b10f-309394aa84e9"
     }
   ]
 }
